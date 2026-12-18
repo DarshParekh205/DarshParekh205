@@ -95,10 +95,6 @@ Static website that organizes popular books by category (fiction, non-fiction, p
 Front-end for an airport management system with pages for flight management, adding flights, adding passengers and viewing passenger information.
 `HTML5` `CSS3`
 
-### 🏦 [NovaBank](https://github.com/DarshParekh205/NovaBank)
-Banking application with separate backend and frontend modules.
-`Java` `HTML` `CSS` `JavaScript`
-
 ---
 
 ## 📊 GitHub Stats
